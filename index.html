@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Appointment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page">
+        <div class="left">
+            <img src="istockphoto-1861987830-612x612.jpg" alt="doctor">
+        </div>
+
+        <div class="right">
+            <h1>Doctor Appointment Form</h1>
+            <hr class="line">
+
+            <form>
+                <table class="form-table">
+                    <tr>
+                        <td class="label-cell"><p>Appointment<br>Date</p></td>
+                        <td class="input-cell"><input type="date" name="date"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell"><p>Appointment<br>Time</p></td>
+                        <td class="input-cell"><input type="time" name="time"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell"><p>Name</p></td>
+                        <td class="input-cell">
+                            <input type="text" name="fname" placeholder="First">
+                            <input type="text" name="lname" placeholder="Last">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell"><p>Gender</p></td>
+                        <td class="input-cell">
+                            <label><input type="radio" name="gender" value="male"> Male</label>
+                            <label><input type="radio" name="gender" value="female" checked> Female</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell"><p>Phone</p></td>
+                        <td class="input-cell"><input type="tel" name="phone" placeholder="####"></td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell"><p>Address</p></td>
+                        <td class="input-cell">
+                            <input type="text" name="city" placeholder="city">
+                            <input type="text" name="state" placeholder="state">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell" valign="top"><p>Your Query</p></td>
+                        <td class="input-cell"><textarea name="query" rows="4" cols="42"></textarea></td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell" valign="top"><p>Appointment<br>Type</p></td>
+                        <td class="input-cell">
+                            <p class="hint">Select which appointment type(s) you require</p>
+                            <label><input type="checkbox" name="type" value="cervix" checked> Cervix checkup</label><br>
+                            <label><input type="checkbox" name="type" value="heart" checked> Heart checkup</label><br>
+                            <label><input type="checkbox" name="type" value="eye"> Eye check-up</label><br>
+                            <label><input type="checkbox" name="type" value="hearing"> Hearing Test</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="label-cell"></td>
+                        <td class="input-cell"><input type="submit" value="Send" class="send-btn"></td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

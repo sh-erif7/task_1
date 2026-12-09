@@ -1,0 +1,67 @@
+body {
+    background-color: #ffffff;
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+}
+
+.page {
+    width: 90%;
+    margin: auto;
+}
+
+.left {
+    width: 42%;
+    float: left;
+}
+
+.left img {
+    width: 100%;
+    display: block;
+}
+
+.right {
+    width: 55%;
+    float: right;
+}
+
+.right h1 {
+    text-align: center;
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.line {
+    border: 1px solid #9b3e3e;
+    margin-bottom: 18px;
+}
+
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.label-cell {
+    width: 25%;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 5px;
+}
+
+.label-cell p {
+    margin: 0;
+}
+
+.input-cell {
+    padding: 5px;
+}
+
+.hint {
+    margin: 0 0 6px 0;
+    font-size: 14px;
+}
+
+.send-btn {
+    margin-top: 8px;
+    cursor: pointer;
+}
